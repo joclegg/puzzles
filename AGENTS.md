@@ -19,6 +19,6 @@ Each repository's own `AGENTS.md` gives its structure and conventions: read it b
 
 - MUST NOT commit project changes here. Change a project in its own repository, through a pull request to its `main`.
 - MUST NOT move the submodules by hand, except to fix `.github/workflows/update-submodules.yml`. Each merge to a project's `main` triggers that workflow, which moves every submodule and merges the change.
-- MUST make a change that affects how the games play in all three apps: Android, iOS and web have the same eight games and behave the same.
+- MUST make a change that affects how the games play in all three apps: Android, iOS and web have the same eleven games and behave the same.
 - MUST change puzzle banks in `puzzles-data` first: the apps pick up the published banks on their own.
 - MUST add a new submodule to `.gitmodules` with `branch = main`, and to its `submodules` list in joclegg-infra's `github/repositories.tf`, so it gets the webhook that triggers the update.
