@@ -1,6 +1,6 @@
 # puzzles
 
-Puzzles is a collection of eight offline puzzle games: Sudoku (classic and killer), Klondike Solitaire, Two Tone, Sightlines, Five Letters, Kakuro, Slide Out and Word Wheel. It ships as an Android app, an iOS app and a website, which all play the same, and syncs saved games between them for players who sign in.
+Puzzles is a collection of eleven offline puzzle games: Sudoku (classic and killer), Klondike Solitaire, Two Tone, Sightlines, Five Letters, Kakuro, Slide Out, Word Wheel, Crossword, Code Breaker and Mines. It ships as an Android app, an iOS app and a website, which all play the same, and syncs saved games between them for players who sign in.
 
 This repository holds no code of its own. It gathers the six Puzzles repositories as git submodules, each pinned to the latest commit on its `main`, so the whole project can be cloned, browsed and searched in one place.
 
